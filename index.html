@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GB DryFruits</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #244b35;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 27px;
+}
+
+header h2 span {
+    color: #e9c887;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url("https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=1400");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #e9c887;
+    color: #244b35;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Products */
+.products-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.products-section h2 {
+    color: #244b35;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.products-section > p {
+    margin-bottom: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ddd;
+    padding-bottom: 20px;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product h3 {
+    color: #244b35;
+    margin: 15px 5px 8px;
+}
+
+.product p {
+    margin: 8px;
+}
+
+.price {
+    color: #a36b25;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+.product button {
+    background: #244b35;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #46734f;
+}
+
+/* About */
+.about {
+    background: #f0e8d8;
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.about h2 {
+    color: #244b35;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact h2 {
+    color: #244b35;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #193526;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2>GB <span>DryFruits</span></h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <h1>Welcome to GB DryFruits</h1>
+
+    <p>
+        Taste the Natural Goodness of Gilgit-Baltistan!
+    </p>
+
+    <a href="#products" class="btn">Shop Now</a>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+
+    <h2>Our Dry Fruits</h2>
+    <p>Fresh, Healthy and Delicious Dry Fruits</p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=500" alt="Almonds">
+            <h3>Almonds (Badam)</h3>
+            <p>Fresh and crunchy almonds.</p>
+            <div class="price">Rs. 2400 / kg</div>
+            <button onclick="order('Almonds')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1604495772376-9657f0035eb5?w=500" alt="Walnuts">
+            <h3>Walnuts (Akhrot)</h3>
+            <p>Natural and healthy walnuts.</p>
+            <div class="price">Rs. 1800 / kg</div>
+            <button onclick="order('Walnuts')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?w=500" alt="Apricots">
+            <h3>Dried Apricots</h3>
+            <p>Sweet and delicious Khubani.</p>
+            <div class="price">Rs. 1200 / kg</div>
+            <button onclick="order('Dried Apricots')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1563412885-139e4045eb8c?w=500" alt="Pistachios">
+            <h3>Pistachios (Pista)</h3>
+            <p>Crunchy and tasty pistachios.</p>
+            <div class="price">Rs. 3200 / kg</div>
+            <button onclick="order('Pistachios')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1574570062533-8e9e7f9b5a2d?w=500" alt="Cashews">
+            <h3>Cashews (Kaju)</h3>
+            <p>Fresh and creamy cashews.</p>
+            <div class="price">Rs. 2800 / kg</div>
+            <button onclick="order('Cashews')">Order Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1590080877777-4e1e9a5b4c9d?w=500" alt="Raisins">
+            <h3>Raisins (Kishmish)</h3>
+            <p>Sweet and natural raisins.</p>
+            <div class="price">Rs. 900 / kg</div>
+            <button onclick="order('Raisins')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About GB DryFruits</h2>
+
+    <p>
+        GB DryFruits brings you delicious and
+        quality dry fruits inspired by the natural
+        beauty of Gilgit-Baltistan.
+        Our mission is to provide natural goodness
+        and healthy products to everyone.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p>For orders and information, contact us on WhatsApp.</p>
+
+    <br>
+
+    <a class="btn"
+       href="https://wa.me/923193488972"
+       target="_blank">
+       Order on WhatsApp
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 GB DryFruits | All Rights Reserved</p>
+</footer>
+
+<script>
+function order(product) {
+
+    let message = "Hello GB DryFruits! I want to order " + product;
+
+    let whatsapp =
+        "https://wa.me/923193488972?text="
+        + encodeURIComponent(message);
+
+    window.open(whatsapp, "_blank");
+}
+</script>
+
+</body>
+</html>
